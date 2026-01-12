@@ -3,8 +3,15 @@
 <head>
   <meta charset="utf-8">
   <title>Admin</title>
+  <!-- โหลด Decap CMS -->
   <script src="https://unpkg.com/decap-cms@latest/dist/decap-cms.js"></script>
 </head>
 <body>
+  <!-- init CMS -->
+  <script>
+    CMS.init({
+      config: '/admin/config.yml'
+    });
+  </script>
 </body>
 </html>
