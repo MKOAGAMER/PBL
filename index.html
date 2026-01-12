@@ -403,13 +403,15 @@
 </head>
 <script>
 
-fetch('/content/site.json')
+fetch('/content/site.json?' + Date.now())
   .then(res => res.json())
   .then(data => {
-    document.getElementById('page-title').innerText = data.title
-    document.getElementById('title').innerText = data.title
-    document.getElementById('description').innerText = data.description
-  }) 
+    document.getElementById('page-title').innerText = data.title;
+    document.getElementById('title').innerText = data.title;
+    document.getElementById('description').innerText = data.description;
+  })
+  .catch(err => console.error("ไม่สามารถโหลด site.json:", err));
+
 
   // Initialize admin authentication flag
   window.isAdminAuthenticated = false;
